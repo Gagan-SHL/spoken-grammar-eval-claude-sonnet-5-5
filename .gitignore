@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+.pytest_cache/
+.DS_Store
